@@ -1,0 +1,106 @@
+<html>
+    <head>
+        <title>footy</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+        <h1 id="stepup">stepup shoes</h1>
+        <nav>
+            <ul>
+              <li><a href="home">Home</a></li>
+              <li><a href="products">Products</a></li>
+              <li><a href="categories">Categories</a></li>
+              <li><a href="contact">Contact</a></li>
+             <li><button id="login" type="button">Log in</button></li>
+               <li></li><button id="register" type="button">Register</button></li>
+            </ul>
+        </nav>
+        </header>
+        <h1>Discover<br>New Arrivals</h1>
+        <button id="shop" type="submit">Shop now</button>
+        <form>
+            <section id="products">
+        <div class="mercurial">
+            <img src="https://i.pinimg.com/736x/02/91/25/029125cb23842c5c9003f40f51494818.jpg" alt="mercurial" >
+             <p>Mercurial vapor</p>
+             <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="phantom">
+            <img src="https://www.bootsplug.com/cdn/shop/files/273D1FFF-074A-46BA-9638-EE909AE947B9.jpg" alt="phantom" >
+            <p>Phantom GP</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="tiempo">
+            <img src="https://i.ebayimg.com/images/g/WuoAAOSwO8Vh60PA/s-l1200.jpg" alt="tiempo" >
+            <p>Tiempo Legend</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="Adidaspredator">
+            <img src="https://i.ebayimg.com/images/g/~QIAAOSwejdoIfxy/s-l1600.webp" alt="adidas predator" width="300" height="auto">
+            <p>Adidas Predator</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="AdidasCopa">
+            <img src="https://sportuno.it/cdn/shop/products/N3TsCtlWtWcYyldXSPORTUNO_2520PRODOTTI_2520-_25202024-01-17T123938.373.jpg?v=1721988286" alt="Adidas Copa">
+            <p>Adidas copa</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="Adidasnemeziz">
+            <img src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/5d5b9aab66594626a2e4afa900ef397c_9366/X_Speedportal.3_Laceless_Firm_Ground_Cleats_Gold_GZ5067_22_model.jpg" alt="adidas nemeziz">
+            <p>Adidas Nemeziz</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="PumaKing">
+            <img src="https://www.studio.co.uk/images/imgzoom/20/20108901_xxl_a1.jpg" alt="puma king" width="300" height="auto">
+            <p>Puma King</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="Pumaultra">
+            <img src="https://i.pinimg.com/1200x/2f/99/33/2f99331cd55f451bed429c8b23bd759b.jpg" alt="puma ultra" width="300" height="auto">
+            <p>Puma Ultra</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        <div id="NewBalanceFuron">
+            <img src="https://nb.scene7.com/is/image/NB/sf1fib8_nb_02_i?$dw_detail_main_lg$&bgc=f1f1f1&layer=1&bgcolor=f1f1f1&blendMode=mult&scale=10&wid=1600&hei=1600" alt="new balance furon" >
+            <p>New Balance Furon</p>
+            <button id="buy" type="submit">Buy now</button>
+        </div>
+        </section>
+        </form>
+        <footer>
+            <p>@ 2025 Footy. All rights reserved</p>
+        </footer>
+        <script>
+// Buy Now buttons
+const buyButtons = document.querySelectorAll("#buy");
+buyButtons.forEach(button => {
+  button.addEventListener("click", function(event) {
+    event.preventDefault();
+    alert("✅ Item added to cart!");//selects all buttons with the id="buy"
+                                     //loops through them
+                                     //adds a click event listener to each one
+                                     //prevents the default behavior when clicked
+                                     //displays a success alert message
+  });
+});
+
+// Login button
+document.getElementById("login").addEventListener("click", function() {
+  alert("🔐 Login functionality coming soon!");
+});
+
+// Register button
+document.getElementById("register").addEventListener("click", function() {
+  alert("📝 Registration functionality coming soon!");
+});
+
+// Shop Now button
+document.getElementById("shop").addEventListener("click", function() {
+  alert("🛍️ Redirecting to products...");
+  document.getElementById("products").scrollIntoView({behavior: "smooth"});
+});
+</script>
+
+    </body>
+</html>
